@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.cheque-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.cheque-table th, .cheque-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.cheque-table th {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+}
+
+.cheque-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.cheque-table tr:hover {
+    background-color: #ddd;
+}
